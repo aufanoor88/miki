@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:46:06Z",
-  "count": 115,
+  "generatedAt": "2026-12-20T11:50:48Z",
+  "count": 116,
   "clips": [
     {
       "id": "Aksi",
@@ -5467,6 +5467,68 @@
           "src": "The Wonderful Spring of Mickey Mouse/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Spring%20of%20Mickey%20Mouse/subs/english_cc.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "The Wonderful Summer of Mickey Mouse",
+      "folder": "The Wonderful Summer of Mickey Mouse",
+      "title": "The Wonderful Summer of Mickey Mouse",
+      "description": "",
+      "tags": [],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "The Wonderful Summer of Mickey Mouse/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Summer%20of%20Mickey%20Mouse/master.m3u8",
+      "thumbnail": "The Wonderful Summer of Mickey Mouse/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Summer%20of%20Mickey%20Mouse/thumb.jpg",
+      "duration": 1373.95,
+      "durationLabel": "22:54",
+      "segments": 229,
+      "fileCount": 354,
+      "sizeMB": 810.68,
+      "createdAt": "2026-12-20T11:47:19Z",
+      "imdbId": "tt13089270",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "The Wonderful Summer of Mickey Mouse/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Summer%20of%20Mickey%20Mouse/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_forced",
+          "lang": "id",
+          "label": "Indonesia (Forced)",
+          "src": "The Wonderful Summer of Mickey Mouse/subs/indonesia_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Summer%20of%20Mickey%20Mouse/subs/indonesia_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "The Wonderful Summer of Mickey Mouse/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/The%20Wonderful%20Summer%20of%20Mickey%20Mouse/subs/english_cc.vtt",
+          "default": false
         }
       ]
     },
