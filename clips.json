@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:41:38Z",
-  "count": 83,
+  "generatedAt": "2026-12-20T10:43:24Z",
+  "count": 84,
   "clips": [
     {
       "id": "Aksi",
@@ -1158,6 +1158,54 @@
           "label": "English (CC)",
           "src": "Keajaiban Lautan Dalam/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Keajaiban%20Lautan%20Dalam/subs/english_cc.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Kehabisan Waktu",
+      "folder": "Kehabisan Waktu",
+      "title": "Kehabisan Waktu",
+      "description": "M5:E8 — Mickey dan Donald menyelamatkan Goofy dari masa lalu.",
+      "tags": [
+        "Musim 5",
+        "M5:E8"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Kehabisan Waktu/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kehabisan%20Waktu/master.m3u8",
+      "thumbnail": "Kehabisan Waktu/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kehabisan%20Waktu/thumb.jpg",
+      "duration": 435.5,
+      "durationLabel": "07:16",
+      "segments": 73,
+      "fileCount": 118,
+      "sizeMB": 256.79,
+      "createdAt": "2026-01-01T10:37:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Kehabisan Waktu/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kehabisan%20Waktu/subs/english_cc.vtt",
           "default": true
         }
       ]
