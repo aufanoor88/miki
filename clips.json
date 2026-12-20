@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:03:52Z",
-  "count": 57,
+  "generatedAt": "2026-12-20T10:05:36Z",
+  "count": 58,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -1014,6 +1014,54 @@
           "label": "English",
           "src": "Koin Harapan/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Koin%20Harapan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Kolam Berenang",
+      "folder": "Kolam Berenang",
+      "title": "Kolam Berenang",
+      "description": "M4:E1 — Musim panas tiba, tapi kolam renangnya dicuri",
+      "tags": [
+        "Musim 4",
+        "M4:E1"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Kolam Berenang/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kolam%20Berenang/master.m3u8",
+      "thumbnail": "Kolam Berenang/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kolam%20Berenang/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 127.56,
+      "createdAt": "2026-01-01T11:03:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Kolam Berenang/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kolam%20Berenang/subs/english.vtt",
           "default": true
         }
       ]
