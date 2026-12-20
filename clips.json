@@ -1,0 +1,62 @@
+{
+  "repo": {
+    "owner": "aufanoor88",
+    "name": "miki",
+    "branch": "main",
+    "pagesUrl": "https://aufanoor88.github.io/miki/",
+    "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
+    "githubUrl": "https://github.com/aufanoor88/miki"
+  },
+  "generatedAt": "2026-12-20T08:40:08Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Croissant Kemenangan",
+      "folder": "Croissant Kemenangan",
+      "title": "Croissant Kemenangan",
+      "description": "M1:E1 — Mickey melawan berbagai rintangan di seluruh Paris untuk mengantar croissant Minnie.",
+      "tags": [
+        "Musim 1",
+        "M1:E1"
+      ],
+      "repo": "aufanoor88/miki-data-1",
+      "branch": "main",
+      "src": "Croissant Kemenangan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/master.m3u8",
+      "thumbnail": "Croissant Kemenangan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/thumb.jpg",
+      "duration": 224.95,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.22,
+      "createdAt": "2026-01-01T12:00:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Croissant Kemenangan/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
