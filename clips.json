@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T12:37:26Z",
-  "count": 118,
+  "generatedAt": "2026-12-20T13:39:45Z",
+  "count": 119,
   "clips": [
     {
       "id": "Aksi",
@@ -5652,6 +5652,70 @@
           "label": "English (CC)",
           "src": "The Wonderful Winter of Mickey Mouse/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20Winter%20of%20Mickey%20Mouse/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "The Wonderful World of Mickey Mouse Steamboat Silly",
+      "folder": "The Wonderful World of Mickey Mouse Steamboat Silly",
+      "title": "The Wonderful World of Mickey Mouse: Steamboat Silly",
+      "description": "Mickey dan kawan-kawan menghentikan ratusan versi rol film Mickey yang membawa malapetaka bagi kota.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "Spesial"
+      ],
+      "repo": "aufanoor88/miki-data-12",
+      "branch": "main",
+      "src": "The Wonderful World of Mickey Mouse Steamboat Silly/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20World%20of%20Mickey%20Mouse%20Steamboat%20Silly/master.m3u8",
+      "thumbnail": "The Wonderful World of Mickey Mouse Steamboat Silly/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20World%20of%20Mickey%20Mouse%20Steamboat%20Silly/thumb.jpg",
+      "duration": 523.36,
+      "durationLabel": "08:43",
+      "segments": 105,
+      "fileCount": 158,
+      "sizeMB": 314.71,
+      "createdAt": "2026-01-01T10:02:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "The Wonderful World of Mickey Mouse Steamboat Silly/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20World%20of%20Mickey%20Mouse%20Steamboat%20Silly/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "The Wonderful World of Mickey Mouse Steamboat Silly/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20World%20of%20Mickey%20Mouse%20Steamboat%20Silly/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "The Wonderful World of Mickey Mouse Steamboat Silly/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-12/main/The%20Wonderful%20World%20of%20Mickey%20Mouse%20Steamboat%20Silly/subs/english_cc.vtt",
           "default": false
         }
       ]
