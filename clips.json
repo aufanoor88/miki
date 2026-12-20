@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:39:25Z",
-  "count": 113,
+  "generatedAt": "2026-12-20T11:41:23Z",
+  "count": 114,
   "clips": [
     {
       "id": "Aksi",
@@ -2535,6 +2535,70 @@
           "src": "Lomba Tiga Kaki/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Lomba%20Tiga%20Kaki/subs/english.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "Malam Permainan",
+      "folder": "Malam Permainan",
+      "title": "Malam Permainan",
+      "description": "M1:E20 — Teman-teman Mickey dalam bahaya setelah dia mencoba memperindah malam permainan mingguan mereka.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "M1:E20"
+      ],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "Malam Permainan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Malam%20Permainan/master.m3u8",
+      "thumbnail": "Malam Permainan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Malam%20Permainan/thumb.jpg",
+      "duration": 443.5,
+      "durationLabel": "07:24",
+      "segments": 74,
+      "fileCount": 121,
+      "sizeMB": 258.36,
+      "createdAt": "2026-01-01T10:07:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Malam Permainan/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Malam%20Permainan/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "Malam Permainan/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Malam%20Permainan/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Malam Permainan/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Malam%20Permainan/subs/english_cc.vtt",
+          "default": false
         }
       ]
     },
