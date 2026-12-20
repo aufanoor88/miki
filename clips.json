@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T08:40:08Z",
-  "count": 1,
+  "generatedAt": "2026-12-20T08:41:15Z",
+  "count": 2,
   "clips": [
     {
       "id": "Croissant Kemenangan",
@@ -54,6 +54,54 @@
           "label": "English",
           "src": "Croissant Kemenangan/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Tidak Ada Layanan",
+      "folder": "Tidak Ada Layanan",
+      "title": "Tidak Ada Layanan",
+      "description": "M1:E2 — Pakaian Mickey dan Donald tidak memenuhi syarat untuk masuk ke diner Goofy.",
+      "tags": [
+        "Musim 1",
+        "M1:E2"
+      ],
+      "repo": "aufanoor88/miki-data-2",
+      "branch": "main",
+      "src": "Tidak Ada Layanan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-2/main/Tidak%20Ada%20Layanan/master.m3u8",
+      "thumbnail": "Tidak Ada Layanan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-2/main/Tidak%20Ada%20Layanan/thumb.jpg",
+      "duration": 224.91,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.78,
+      "createdAt": "2026-01-01T11:59:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Tidak Ada Layanan/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-2/main/Tidak%20Ada%20Layanan/subs/english.vtt",
           "default": true
         }
       ]
