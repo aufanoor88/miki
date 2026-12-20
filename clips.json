@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:15:44Z",
-  "count": 66,
+  "generatedAt": "2026-12-20T10:16:55Z",
+  "count": 67,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -1590,6 +1590,54 @@
           "label": "English",
           "src": "Mickey Monyet/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Mickey%20Monyet/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Mimpi yang Sempurna",
+      "folder": "Mimpi yang Sempurna",
+      "title": "Mimpi yang Sempurna",
+      "description": "M4:E10 — Mimpi sempurna menanti Mickey yang mengantuk.",
+      "tags": [
+        "Musim 4",
+        "M4:E10"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Mimpi yang Sempurna/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Mimpi%20yang%20Sempurna/master.m3u8",
+      "thumbnail": "Mimpi yang Sempurna/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Mimpi%20yang%20Sempurna/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 131.66,
+      "createdAt": "2026-01-01T10:54:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Mimpi yang Sempurna/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Mimpi%20yang%20Sempurna/subs/english.vtt",
           "default": true
         }
       ]
