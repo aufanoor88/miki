@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T09:15:55Z",
-  "count": 22,
+  "generatedAt": "2026-12-20T09:17:09Z",
+  "count": 23,
   "clips": [
     {
       "id": "Astaga",
@@ -822,6 +822,54 @@
           "label": "English",
           "src": "Teman Hantu/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Teman%20Hantu/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Tenggak",
+      "folder": "Tenggak",
+      "title": "Tenggak",
+      "description": "M2:E4 — Mickey dan Goofy menyusut hingga berukuran mini.",
+      "tags": [
+        "Musim 2",
+        "M2:E4"
+      ],
+      "repo": "aufanoor88/miki-data-9",
+      "branch": "main",
+      "src": "Tenggak/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Tenggak/master.m3u8",
+      "thumbnail": "Tenggak/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Tenggak/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.24,
+      "createdAt": "2026-01-01T11:38:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Tenggak/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Tenggak/subs/english.vtt",
           "default": true
         }
       ]
