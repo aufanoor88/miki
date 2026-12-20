@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:35:26Z",
-  "count": 111,
+  "generatedAt": "2026-12-20T11:37:26Z",
+  "count": 112,
   "clips": [
     {
       "id": "Aksi",
@@ -55,6 +55,70 @@
           "src": "Aksi/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Aksi/subs/english.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "Aksi menghilang",
+      "folder": "Aksi menghilang",
+      "title": "Aksi menghilang",
+      "description": "M1:E18 — Mickey berusaha selamtkan Minnie setelah secara tidak sengaja buatnya hilang dengan tongkat ajaib.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "M1:E18"
+      ],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "Aksi menghilang/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Aksi%20menghilang/master.m3u8",
+      "thumbnail": "Aksi menghilang/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Aksi%20menghilang/thumb.jpg",
+      "duration": 443.5,
+      "durationLabel": "07:24",
+      "segments": 74,
+      "fileCount": 121,
+      "sizeMB": 258.45,
+      "createdAt": "2026-01-01T10:09:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Aksi menghilang/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Aksi%20menghilang/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "Aksi menghilang/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Aksi%20menghilang/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Aksi menghilang/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Aksi%20menghilang/subs/english_cc.vtt",
+          "default": false
         }
       ]
     },
