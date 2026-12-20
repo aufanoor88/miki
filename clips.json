@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:13:53Z",
-  "count": 101,
+  "generatedAt": "2026-12-20T11:16:28Z",
+  "count": 102,
   "clips": [
     {
       "id": "Aksi",
@@ -1703,6 +1703,70 @@
           "src": "Kelezatan Turki/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kelezatan%20Turki/subs/english.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "Kencan Yang Biasa",
+      "folder": "Kencan Yang Biasa",
+      "title": "Kencan Yang Biasa",
+      "description": "M1:E8 — Mickey dan Minnie berusaha agar kencan makan malam yang biasa menjadi sesuatu yang luar biasa.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "M1:E8"
+      ],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "Kencan Yang Biasa/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Kencan%20Yang%20Biasa/master.m3u8",
+      "thumbnail": "Kencan Yang Biasa/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Kencan%20Yang%20Biasa/thumb.jpg",
+      "duration": 443.5,
+      "durationLabel": "07:24",
+      "segments": 74,
+      "fileCount": 121,
+      "sizeMB": 256.33,
+      "createdAt": "2026-01-01T10:19:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Kencan Yang Biasa/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Kencan%20Yang%20Biasa/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "Kencan Yang Biasa/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Kencan%20Yang%20Biasa/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Kencan Yang Biasa/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Kencan%20Yang%20Biasa/subs/english_cc.vtt",
+          "default": false
         }
       ]
     },
