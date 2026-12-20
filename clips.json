@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T08:50:44Z",
-  "count": 7,
+  "generatedAt": "2026-12-20T08:51:46Z",
+  "count": 8,
   "clips": [
     {
       "id": "Astaga",
@@ -102,6 +102,54 @@
           "label": "English",
           "src": "Croissant Kemenangan/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Geger Panda",
+      "folder": "Geger Panda",
+      "title": "Geger Panda",
+      "description": "M1:E8 — Mickey mencoba memotret panda pemalu di Kebun Binatang Beijing.",
+      "tags": [
+        "Musim 1",
+        "M1:E8"
+      ],
+      "repo": "aufanoor88/miki-data-8",
+      "branch": "main",
+      "src": "Geger Panda/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-8/main/Geger%20Panda/master.m3u8",
+      "thumbnail": "Geger Panda/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-8/main/Geger%20Panda/thumb.jpg",
+      "duration": 224.95,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 131.68,
+      "createdAt": "2026-01-01T11:53:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Geger Panda/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-8/main/Geger%20Panda/subs/english.vtt",
           "default": true
         }
       ]
