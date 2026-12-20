@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:21:14Z",
-  "count": 70,
+  "generatedAt": "2026-12-20T10:22:48Z",
+  "count": 71,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -3260,6 +3260,54 @@
           "label": "English",
           "src": "Touchdown dan Kalah/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Touchdown%20dan%20Kalah/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Tuan yang Bergaya",
+      "folder": "Tuan yang Bergaya",
+      "title": "Tuan yang Bergaya",
+      "description": "M4:E14 — Minnie mendaftarkan Mickey ke sekolah tata krama.",
+      "tags": [
+        "Musim 4",
+        "M4:E14"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Tuan yang Bergaya/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Tuan%20yang%20Bergaya/master.m3u8",
+      "thumbnail": "Tuan yang Bergaya/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Tuan%20yang%20Bergaya/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 132.35,
+      "createdAt": "2026-01-01T10:50:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Tuan yang Bergaya/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Tuan%20yang%20Bergaya/subs/english.vtt",
           "default": true
         }
       ]
