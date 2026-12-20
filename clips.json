@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:40:24Z",
-  "count": 82,
+  "generatedAt": "2026-12-20T10:41:38Z",
+  "count": 83,
   "clips": [
     {
       "id": "Aksi",
@@ -678,6 +678,54 @@
           "label": "English",
           "src": "Flipperboobootosis/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Flipperboobootosis/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Gardu Tol Untuk Siapa",
+      "folder": "Gardu Tol Untuk Siapa",
+      "title": "Gardu Tol Untuk Siapa",
+      "description": "M5:E7 — Mickey merasa bersalah setelah gagal membayar tol.",
+      "tags": [
+        "Musim 5",
+        "M5:E7"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Gardu Tol Untuk Siapa/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Gardu%20Tol%20Untuk%20Siapa/master.m3u8",
+      "thumbnail": "Gardu Tol Untuk Siapa/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Gardu%20Tol%20Untuk%20Siapa/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 131.05,
+      "createdAt": "2026-01-01T10:38:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Gardu Tol Untuk Siapa/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Gardu%20Tol%20Untuk%20Siapa/subs/english.vtt",
           "default": true
         }
       ]
