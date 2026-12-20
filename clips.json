@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:26:42Z",
-  "count": 73,
+  "generatedAt": "2026-12-20T10:28:23Z",
+  "count": 74,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -1782,6 +1782,54 @@
           "label": "English",
           "src": "Musim Semi/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Musim%20Semi/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Nasib Mujur",
+      "folder": "Nasib Mujur",
+      "title": "Nasib Mujur",
+      "description": "M4:E17 — Mickey mati-matian mencari jimat keberuntungan.",
+      "tags": [
+        "Musim 4",
+        "M4:E17"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Nasib Mujur/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Nasib%20Mujur/master.m3u8",
+      "thumbnail": "Nasib Mujur/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Nasib%20Mujur/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 132.72,
+      "createdAt": "2026-01-01T10:47:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Nasib Mujur/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Nasib%20Mujur/subs/english.vtt",
           "default": true
         }
       ]
