@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T09:23:36Z",
-  "count": 28,
+  "generatedAt": "2026-12-20T09:24:46Z",
+  "count": 29,
   "clips": [
     {
       "id": "Astaga",
@@ -534,6 +534,54 @@
           "label": "English",
           "src": "Kuras Habis/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Kuras%20Habis/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Mickey Monyet",
+      "folder": "Mickey Monyet",
+      "title": "Mickey Monyet",
+      "description": "M2:E10 — Monyet jahil mencuri identitas Mickey.",
+      "tags": [
+        "Musim 2",
+        "M2:E10"
+      ],
+      "repo": "aufanoor88/miki-data-9",
+      "branch": "main",
+      "src": "Mickey Monyet/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Mickey%20Monyet/master.m3u8",
+      "thumbnail": "Mickey Monyet/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Mickey%20Monyet/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 131.2,
+      "createdAt": "2026-01-01T11:32:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Mickey Monyet/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Mickey%20Monyet/subs/english.vtt",
           "default": true
         }
       ]
