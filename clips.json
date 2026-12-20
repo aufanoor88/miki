@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:09:45Z",
-  "count": 61,
+  "generatedAt": "2026-12-20T10:10:59Z",
+  "count": 62,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -2407,6 +2407,44 @@
           "src": "Tenggak/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Tenggak/subs/english.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "Terinspirasi Lebah",
+      "folder": "Terinspirasi Lebah",
+      "title": "Terinspirasi Lebah",
+      "description": "M4:E5 — Seekor lebah mengganggu Mickey saat sedang dilukis.",
+      "tags": [
+        "Musim 4",
+        "M4:E5"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Terinspirasi Lebah/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Terinspirasi%20Lebah/master.m3u8",
+      "thumbnail": "Terinspirasi Lebah/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Terinspirasi%20Lebah/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 64,
+      "sizeMB": 133.23,
+      "createdAt": "2026-01-01T10:59:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
         }
       ]
     },
