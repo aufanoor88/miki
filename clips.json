@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:33:26Z",
-  "count": 110,
+  "generatedAt": "2026-12-20T11:35:26Z",
+  "count": 111,
   "clips": [
     {
       "id": "Aksi",
@@ -1190,6 +1190,70 @@
           "label": "English (CC)",
           "src": "Hanya Kita Berempat/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Hanya%20Kita%20Berempat/subs/english_cc.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Harta Karun Tak Terhingga",
+      "folder": "Harta Karun Tak Terhingga",
+      "title": "Harta Karun Tak Terhingga",
+      "description": "M1:E17 — Rekan kru, yaitu Mickey dan Minnie berusaha menemukan harta karun sebelum Peg-Leg Pete.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "M1:E17"
+      ],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "Harta Karun Tak Terhingga/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Harta%20Karun%20Tak%20Terhingga/master.m3u8",
+      "thumbnail": "Harta Karun Tak Terhingga/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Harta%20Karun%20Tak%20Terhingga/thumb.jpg",
+      "duration": 443.5,
+      "durationLabel": "07:24",
+      "segments": 74,
+      "fileCount": 121,
+      "sizeMB": 259.23,
+      "createdAt": "2026-01-01T10:10:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Harta Karun Tak Terhingga/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Harta%20Karun%20Tak%20Terhingga/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "Harta Karun Tak Terhingga/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Harta%20Karun%20Tak%20Terhingga/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Harta Karun Tak Terhingga/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Harta%20Karun%20Tak%20Terhingga/subs/english_cc.vtt",
           "default": false
         }
       ]
