@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:36:09Z",
-  "count": 79,
+  "generatedAt": "2026-12-20T10:37:57Z",
+  "count": 80,
   "clips": [
     {
       "id": "Aksi",
@@ -1062,6 +1062,54 @@
           "label": "English (CC)",
           "src": "Keajaiban Lautan Dalam/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Keajaiban%20Lautan%20Dalam/subs/english_cc.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Kejutan",
+      "folder": "Kejutan",
+      "title": "Kejutan",
+      "description": "M5:E4 — Minnie kesulitan menjauhkan Mickey dari hadiahnya.",
+      "tags": [
+        "Musim 5",
+        "M5:E4"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Kejutan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kejutan/master.m3u8",
+      "thumbnail": "Kejutan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kejutan/thumb.jpg",
+      "duration": 435.45,
+      "durationLabel": "07:15",
+      "segments": 73,
+      "fileCount": 118,
+      "sizeMB": 252.48,
+      "createdAt": "2026-01-01T10:41:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Kejutan/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Kejutan/subs/english_cc.vtt",
           "default": true
         }
       ]
