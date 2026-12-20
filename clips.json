@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T09:18:29Z",
-  "count": 24,
+  "generatedAt": "2026-12-20T09:19:43Z",
+  "count": 25,
   "clips": [
     {
       "id": "Astaga",
@@ -246,6 +246,54 @@
           "label": "English",
           "src": "Geger Panda/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-8/main/Geger%20Panda/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Kapten Donald",
+      "folder": "Kapten Donald",
+      "title": "Kapten Donald",
+      "description": "M2:E6 — Mickey tak sabar berlayar di perahu Donald.",
+      "tags": [
+        "Musim 2",
+        "M2:E6"
+      ],
+      "repo": "aufanoor88/miki-data-9",
+      "branch": "main",
+      "src": "Kapten Donald/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Kapten%20Donald/master.m3u8",
+      "thumbnail": "Kapten Donald/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Kapten%20Donald/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.65,
+      "createdAt": "2026-01-01T11:36:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Kapten Donald/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Kapten%20Donald/subs/english.vtt",
           "default": true
         }
       ]
