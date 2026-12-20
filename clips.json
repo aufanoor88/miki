@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T09:51:12Z",
-  "count": 49,
+  "generatedAt": "2026-12-20T09:52:22Z",
+  "count": 50,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -1734,6 +1734,54 @@
           "label": "English",
           "src": "Sosis New York/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-4/main/Sosis%20New%20York/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Sweater Pasangan",
+      "folder": "Sweater Pasangan",
+      "title": "Sweater Pasangan",
+      "description": "M3:E11 — Mickey memakai sweter yang tidak nyaman.",
+      "tags": [
+        "Musim 3",
+        "M3:E11"
+      ],
+      "repo": "aufanoor88/miki-data-9",
+      "branch": "main",
+      "src": "Sweater Pasangan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Sweater%20Pasangan/master.m3u8",
+      "thumbnail": "Sweater Pasangan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Sweater%20Pasangan/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 127.59,
+      "createdAt": "2026-01-01T11:11:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Sweater Pasangan/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Sweater%20Pasangan/subs/english.vtt",
           "default": true
         }
       ]
