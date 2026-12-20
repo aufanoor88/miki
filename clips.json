@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T09:35:19Z",
-  "count": 38,
+  "generatedAt": "2026-12-20T09:36:56Z",
+  "count": 39,
   "clips": [
     {
       "id": "Astaga",
@@ -246,6 +246,54 @@
           "label": "English",
           "src": "Croissant Kemenangan/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-1/main/Croissant%20Kemenangan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dansa Perpisahan",
+      "folder": "Dansa Perpisahan",
+      "title": "Dansa Perpisahan",
+      "description": "M2:E20 — Mickey berkompetisi dalam pertarungan tarian rakyat Rusia.",
+      "tags": [
+        "Musim 2",
+        "M2:E20"
+      ],
+      "repo": "aufanoor88/miki-data-9",
+      "branch": "main",
+      "src": "Dansa Perpisahan/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Dansa%20Perpisahan/master.m3u8",
+      "thumbnail": "Dansa Perpisahan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Dansa%20Perpisahan/thumb.jpg",
+      "duration": 225.09,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 131.51,
+      "createdAt": "2026-01-01T11:22:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Dansa Perpisahan/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-9/main/Dansa%20Perpisahan/subs/english.vtt",
           "default": true
         }
       ]
