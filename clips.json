@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T08:43:21Z",
-  "count": 4,
+  "generatedAt": "2026-12-20T08:44:17Z",
+  "count": 5,
   "clips": [
     {
       "id": "Croissant Kemenangan",
@@ -150,6 +150,54 @@
           "label": "English",
           "src": "Tidak Ada Layanan/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-2/main/Tidak%20Ada%20Layanan/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Tokyo Ayo",
+      "folder": "Tokyo Ayo",
+      "title": "Tokyo Ayo",
+      "description": "M1:E5 — Akibat lalu lintas padat di jam sibuk, Mickey salah naik kereta peluru.",
+      "tags": [
+        "Musim 1",
+        "M1:E5"
+      ],
+      "repo": "aufanoor88/miki-data-5",
+      "branch": "main",
+      "src": "Tokyo Ayo/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-5/main/Tokyo%20Ayo/master.m3u8",
+      "thumbnail": "Tokyo Ayo/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-5/main/Tokyo%20Ayo/thumb.jpg",
+      "duration": 224.95,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.54,
+      "createdAt": "2026-01-01T11:56:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Tokyo Ayo/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-5/main/Tokyo%20Ayo/subs/english.vtt",
           "default": true
         }
       ]
