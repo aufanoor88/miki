@@ -7,9 +7,57 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:29:57Z",
-  "count": 75,
+  "generatedAt": "2026-12-20T10:31:29Z",
+  "count": 76,
   "clips": [
+    {
+      "id": "Aksi",
+      "folder": "Aksi",
+      "title": "Aksi",
+      "description": "M4:E19 — Mickey dan Minnie mengejar rol film yang lepas di Hollywood.",
+      "tags": [
+        "Musim 4",
+        "M4:E19"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Aksi/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Aksi/master.m3u8",
+      "thumbnail": "Aksi/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Aksi/thumb.jpg",
+      "duration": 225.14,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 133.35,
+      "createdAt": "2026-01-01T10:45:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Aksi/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Aksi/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
     {
       "id": "Ala Kadarnya",
       "folder": "Ala Kadarnya",
