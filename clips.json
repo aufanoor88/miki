@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T10:07:00Z",
-  "count": 59,
+  "generatedAt": "2026-12-20T10:08:32Z",
+  "count": 60,
   "clips": [
     {
       "id": "Ala Kadarnya",
@@ -2742,6 +2742,54 @@
           "label": "English",
           "src": "Tokyo Ayo/subs/english.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-5/main/Tokyo%20Ayo/subs/english.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Touchdown dan Kalah",
+      "folder": "Touchdown dan Kalah",
+      "title": "Touchdown dan Kalah",
+      "description": "M4:E3 — Mickey dan kawan-kawan melawan tim penjahat.",
+      "tags": [
+        "Musim 4",
+        "M4:E3"
+      ],
+      "repo": "aufanoor88/miki-data-10",
+      "branch": "main",
+      "src": "Touchdown dan Kalah/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Touchdown%20dan%20Kalah/master.m3u8",
+      "thumbnail": "Touchdown dan Kalah/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Touchdown%20dan%20Kalah/thumb.jpg",
+      "duration": 225.05,
+      "durationLabel": "03:45",
+      "segments": 38,
+      "fileCount": 65,
+      "sizeMB": 129.38,
+      "createdAt": "2026-01-01T11:01:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "english",
+          "lang": "en",
+          "label": "English",
+          "src": "Touchdown dan Kalah/subs/english.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Touchdown%20dan%20Kalah/subs/english.vtt",
           "default": true
         }
       ]
