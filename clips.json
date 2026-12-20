@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufanoor88/miki/main/",
     "githubUrl": "https://github.com/aufanoor88/miki"
   },
-  "generatedAt": "2026-12-20T11:08:52Z",
-  "count": 99,
+  "generatedAt": "2026-12-20T11:11:25Z",
+  "count": 100,
   "clips": [
     {
       "id": "Aksi",
@@ -3559,6 +3559,70 @@
           "src": "Sepatu Baru/subs/english_cc.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-10/main/Sepatu%20Baru/subs/english_cc.vtt",
           "default": true
+        }
+      ]
+    },
+    {
+      "id": "Serigala Besar Yang Jahat",
+      "folder": "Serigala Besar Yang Jahat",
+      "title": "Serigala Besar Yang Jahat",
+      "description": "M1:E6 — Mickey Tikus mencoba mengubah Serigala Besar Yang Jahat menjadi baik.",
+      "tags": [
+        "The Wonderful World of Mickey Mouse",
+        "M1:E6"
+      ],
+      "repo": "aufanoor88/miki-data-11",
+      "branch": "main",
+      "src": "Serigala Besar Yang Jahat/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Serigala%20Besar%20Yang%20Jahat/master.m3u8",
+      "thumbnail": "Serigala Besar Yang Jahat/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Serigala%20Besar%20Yang%20Jahat/thumb.jpg",
+      "duration": 443.5,
+      "durationLabel": "07:24",
+      "segments": 74,
+      "fileCount": 121,
+      "sizeMB": 260.94,
+      "createdAt": "2026-01-01T10:21:00Z",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Serigala Besar Yang Jahat/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Serigala%20Besar%20Yang%20Jahat/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "indonesia_2",
+          "lang": "id",
+          "label": "Indonesia #2",
+          "src": "Serigala Besar Yang Jahat/subs/indonesia_2.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Serigala%20Besar%20Yang%20Jahat/subs/indonesia_2.vtt",
+          "default": false
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Serigala Besar Yang Jahat/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufanoor88/miki-data-11/main/Serigala%20Besar%20Yang%20Jahat/subs/english_cc.vtt",
+          "default": false
         }
       ]
     },
